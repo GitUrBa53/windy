@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 Pizza
 Sandwiches
 Chili
+=======
+The Matrix
+It's a Wonderful Life
+The Grinch
+>>>>>>> movies
